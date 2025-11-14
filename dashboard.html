@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Biblioteca Digital - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1><img src="img/logo.jpeg" alt="Logo Biblioteca" class="logo"> Mi Biblioteca Digital</h1>
+        <p id="bienvenida"></p>
+
+        <h2>Buscar Libro</h2>
+        <input type="text" id="buscarLibroInput" placeholder="Buscar por título...">
+
+        <h2>Libros</h2>
+        <table id="tablaLibros" border="1" cellpadding="5"></table>
+
+        <h2>Préstamos</h2>
+        <table id="tablaPrestamos" border="1" cellpadding="5"></table>
+
+        <div id="adminSeccion">
+            <h2>Agregar Nuevo Libro (Solo Admin)</h2>
+            <form id="formLibro">
+                <label for="titulo">Título:</label><br>
+                <input type="text" id="titulo" required><br><br>
+                <label for="autor">Autor:</label><br>
+                <input type="text" id="autor" required><br><br>
+                <button type="submit">📚 Agregar Libro</button>
+            </form>
+        </div>
+
+        <p><a href="index.html">Cerrar sesión</a></p>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
